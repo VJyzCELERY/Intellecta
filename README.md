@@ -1,6 +1,14 @@
 # Intellecta
 
-Intellecta is a time management application with the ability to run a local LLM developed with Node js and python. The app is primarily developed with only reasoning model in mind.
+Intellecta is a desktop learning management and time management app powered by a locally run LLM. It is built with Electron (Node.js) for the app and a Python FastAPI backend for the AI features, and was developed primarily with reasoning models in mind.
+
+Features:
+- Courses and learning materials with a built-in editor
+- Calendar and schedule management
+- AI assistant running a local GGUF model through llama.cpp (llama-cpp-python)
+- Session-based RAG: answers grounded in your uploaded files, indexed with FAISS
+- Schedule-aware assistant mode that uses your upcoming events to help plan your time
+- Speech input through Whisper speech-to-text
 
 ---
 
